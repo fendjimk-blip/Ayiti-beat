@@ -1,5 +1,9 @@
 # Ayiti Beat 🇭🇹
-Runner rythmique : chaque saut tombe sur le beat. 4 décors inspirés d’Haïti (Labadee, Port-au-Prince, Citadelle Laferrière, Carnaval de Jacmel) qui changent avec le score.
+Jwèt kous ritmik plen ekran : SOTE ak VOLE sou bit mizik la.
 
-Jouer : ouvrir `index.html` (ou activer GitHub Pages : Settings → Pages → branche `main`).
-Contrôles : boutons SAUT, Espace / ↑ / W, ou toucher l’écran.
+- **500 nivo** (20 mond × 25 nivo), pi di chak fwa (vitès, kantite obstak, mi VOLE)
+- **Jwe lib** (san fen), **Boutik** (6 pèsonaj + bagay), **Paramèt** (4 lang, mizik, son, vibrasyon, kalite grafik)
+- 3 lavi · 2 bouton : SOTE (Espas / ↑) ak VOLE (→ / D / F) · tape rapid = mouvman rapid, kenbe = mouvman pi dousman
+- Lang : Kreyòl · Français · Español · English
+
+Jwe : louvri `index.html` (oswa GitHub Pages : Settings → Pages → branch `main`).
